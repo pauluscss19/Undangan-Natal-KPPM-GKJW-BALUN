@@ -1,0 +1,40 @@
+.simply-countdown {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  width: min(100%, 19rem);
+  margin-top: 1.25rem;
+  padding: 0.65rem 0;
+  border-block: 1px solid var(--rule);
+}
+
+.simply-countdown:empty {
+  display: none;
+}
+
+.simply-section {
+  min-width: 0;
+  text-align: center;
+}
+
+.simply-section + .simply-section {
+  border-left: 1px solid var(--rule);
+}
+
+.simply-amount,
+.simply-word {
+  display: block;
+}
+
+.simply-amount {
+  color: var(--maroon);
+  font-size: 1.15rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+.simply-word {
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.2;
+}
