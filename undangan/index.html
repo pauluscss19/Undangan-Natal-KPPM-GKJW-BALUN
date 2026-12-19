@@ -18,6 +18,35 @@
 
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="countdown/simplyCountdown.theme.default.css">
+  <style>
+    .rsvp-contacts {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+      max-width: 34rem;
+      margin-top: 1.5rem;
+    }
+
+    .rsvp-contact {
+      min-height: 4rem;
+      margin-top: 0;
+      padding: 0.65rem 0.95rem;
+      text-align: left;
+    }
+
+    .rsvp-number {
+      display: block;
+      margin-top: 0.25rem;
+      font-size: 0.85rem;
+      font-weight: 400;
+    }
+
+    @media (max-width: 34rem) {
+      .rsvp-contacts {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  </style>
   <script src="countdown/simplyCountdown.min.js"></script>
 </head>
 
@@ -162,6 +191,33 @@
             <li><span class="swatch swatch-maroon" aria-hidden="true"></span>Merah Maroon</li>
             <li><span class="swatch swatch-army" aria-hidden="true"></span>Hijau Army</li>
           </ul>
+        </div>
+        <div class="section-ornament" aria-hidden="true"></div>
+      </section>
+
+      <section id="rsvp" class="section" aria-labelledby="rsvpTitle">
+        <div class="section-inner">
+          <h2 id="rsvpTitle">Konfirmasi Kehadiran</h2>
+          <div class="rsvp-contacts">
+            <a class="button button-primary rsvp-contact"
+              href="https://wa.me/6285806225939?text=Halo%20Kak%20Sigit%2C%20saya%20ingin%20mengonfirmasi%20kehadiran%20untuk%20Perayaan%20Natal%20BRIGHT%20KPPM%20GKJW%20Lamongan."
+              target="_blank" rel="noopener noreferrer">
+              <span>
+                WhatsApp Sigit
+                <span class="rsvp-number">+62 858-0622-5939</span>
+              </span>
+              <span class="button-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="button button-primary rsvp-contact"
+              href="https://wa.me/6285746336485?text=Halo%20Kak%20Beni%2C%20saya%20ingin%20mengonfirmasi%20kehadiran%20untuk%20Perayaan%20Natal%20BRIGHT%20KPPM%20GKJW%20Lamongan."
+              target="_blank" rel="noopener noreferrer">
+              <span>
+                WhatsApp Beni
+                <span class="rsvp-number">+62 857-4633-6485</span>
+              </span>
+              <span class="button-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
         </div>
         <div class="section-ornament" aria-hidden="true"></div>
       </section>
